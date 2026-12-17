@@ -27,7 +27,7 @@ Two video clips of differing image qualities are used, each provided at two fram
 
 ## How to Run
 1. Clone or download the repository and ensure all `.m` function files and `.mp4` video clips are in the same working directory.
-2. Open `Frame_Interp_Teset.mlx` in MATLAB.
+2. Open `Naruto.mlx` in MATLAB.
 3. Run all sections of the Live Script sequentially.
 4. Review the printed Cosine Similarity table, conclusion summary, and side-by-side frame figures, and record qualitative notes in the **Visual Observations** section.
 5. Check the working directory for the exported 60 fps demonstration videos (`60fps_KungFu_<method>.mp4` and `60fps_Naruto_<method>.mp4`).
